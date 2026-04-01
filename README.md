@@ -7,8 +7,8 @@ O curso de Front-end em React, desenvolvido e oferecido pela [Ada Tech](https://
 * Na segunda parte do curso: o React, por meio da exposição dos seus conceitos fundamentais alinhados a projetos práticos que exploram e aprofundam cada um desses conceitos.
 
 ## Módulos
-* HTML;
-* JavaScript;
+* [HTML](MODULO-HTML-E-CSS/) ```/MODULO-HTML-CSS```;
+* [JavaScript](MODULO-JS/) ```/MODULO-JS```;
 * TypeScript, POO e Browser APIs;
 * React I: Introdução e Componentes em Classe;
 * React II: Componentes Funcionais e Hooks;
