@@ -1,3 +1,5 @@
+// VARIÁVEIS
+
 // Utilize sempre o "Camel Case" no JavaScript
 // JavaScript possui tipagem dinâmica: infere os tipos de dados
 // JavaScript possui tipagem fraca, por isso, foi criado o superset: TypeScript
@@ -28,3 +30,19 @@ notaDoAluno = 8; // let pode ser reatribuída e deve ser utilizada em escopo ape
 
 console.log("Nota do Aluno reatribuída:", notaDoAluno);
 console.log("Média do Aluno:", mediaDoAluno);
+
+// ---------------------------------------------------------------
+
+// OPERADORES MATEMÁTICOS
+
+const nota1 = 7;
+const nota2 = 10;
+
+const somaDasNotas = nota1 + nota2;
+const mediaDasNotas = (nota1 + nota2) / 2;
+
+console.log("Soma das Notas é:", somaDasNotas);
+console.log("Média das Notas é:", mediaDasNotas);
+
+const raizQuadrada = 85;
+console.log("A raíz quadrada de 85 é ≃", Math.sqrt(raizQuadrada));
